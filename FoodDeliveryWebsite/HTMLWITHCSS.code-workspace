@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../HTMLWITHCSS"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "StonePS"
+	}
+}
